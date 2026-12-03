@@ -25,4 +25,4 @@ En otra pc acomodamos la carpeta y las dependencias de Node para volver a levant
 Hicimos el trello y intentamos configurar el router.
 
 ## Dia 5 
-configuramos el router bien :)
+configuramos el router bien y terminamos el readme :)
