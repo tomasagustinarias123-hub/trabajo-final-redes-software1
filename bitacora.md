@@ -23,3 +23,6 @@ En otra pc acomodamos la carpeta y las dependencias de Node para volver a levant
 
 ## Dia 4 
 Hicimos el trello y intentamos configurar el router.
+
+## Dia 5 
+configuramos el router bien :)
