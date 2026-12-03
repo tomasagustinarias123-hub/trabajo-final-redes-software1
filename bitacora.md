@@ -20,3 +20,6 @@ Cambiamos los botones de index.html por los 5 comandos de avance del robot adela
 ## Dia 3
 
 En otra pc acomodamos la carpeta y las dependencias de Node para volver a levantar servidor-prueba.js sin el error module not found y repasar la explicacion para la defensa.
+
+## Dia 4 
+Hicimos el trello y intentamos configurar el router.
